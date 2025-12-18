@@ -1,0 +1,5 @@
+{
+  "name": "VIMC Port Data Portal",
+  "description": "A comprehensive dashboard for authentication and visualizing port logistics data including container, bulk, and RORO volumes, as well as master data management.",
+  "requestFramePermissions": []
+}
